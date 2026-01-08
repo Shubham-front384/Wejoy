@@ -1,0 +1,144 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid;
+  position: relative;
+}
+nav .menu {
+  padding: 15px;
+  border-right: 1px solid;
+}
+nav .menu .menu-icon {
+  font-size: clamp(20px, 2vw, 26px);
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+}
+nav .nav-menu {
+  width: 50%;
+  height: 100vh;
+  background: #fdb5ce;
+  position: absolute;
+  top: 0;
+  border-right: 1px solid;
+  padding-top: 10rem;
+  transform: translateX(-100%);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+nav .nav-menu .menu {
+  list-style-type: none;
+  text-transform: capitalize;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 0;
+}
+nav .nav-menu .menu li {
+  cursor: pointer;
+  position: relative;
+  color: #000;
+  transition: color 0.3s ease;
+}
+nav .nav-menu .menu li.active {
+  color: #fff;
+  font-weight: 500;
+}
+nav .nav-menu .menu li:hover {
+  color: #fff;
+}
+nav .nav-menu .social {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 1.5rem 0;
+}
+nav .nav-menu .social li i {
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  padding: 5px;
+  background: #a8d3da;
+  border-radius: 10px;
+  border: 1px solid;
+  box-shadow: 3px 2px #000;
+  cursor: pointer;
+  border-right: 0;
+}
+nav .nav-menu .social li:nth-child(2) i {
+  background: #ed2b2a;
+}
+nav .nav-menu .social li:last-child i {
+  background: #9abf80;
+}
+nav .nav-menu .social li:hover i {
+  box-shadow: 2px 1px #000;
+}
+nav .nav-menu .p-name {
+  position: absolute;
+  bottom: 5%;
+  width: 100%;
+  padding: 1rem;
+  font-size: clamp(3rem, 8vw, 7rem);
+  text-transform: uppercase;
+  line-height: 0.9;
+  white-space: normal;
+  word-break: break-word;
+  opacity: 0.15;
+  pointer-events: none;
+}
+nav .nav-open {
+  transform: translateX(0);
+}
+nav .nav-contact {
+  border-left: 1px solid;
+  padding: 15px;
+  background: #fdb5ce;
+}
+nav .nav-contact .phone {
+  font-size: clamp(20px, 2vw, 26px);
+}
+nav .nav-contact .contact-name {
+  display: none;
+  opacity: 0;
+  font-size: clamp(0.85rem, 1.5vw, 1rem);
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  nav .menu {
+    padding: 20px;
+  }
+  nav .nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+  }
+  nav .nav-contact {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 20px;
+  }
+  nav .nav-contact .contact-name {
+    text-transform: capitalize;
+    display: block;
+    opacity: 1;
+  }
+}
+@media (min-width: 1024px) {
+  nav .menu {
+    padding: 25px;
+  }
+  nav .nav-menu {
+    padding-top: 0;
+  }
+  nav .nav-contact {
+    padding: 25px;
+  }
+}/*# sourceMappingURL=Header.css.map */
